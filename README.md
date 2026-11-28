@@ -14,7 +14,11 @@
 
 
 ##  About Me
-I am a final year engineering student developing robust and scalable autonomous vehicle and robotic systems through advanced multi-sensor fusion, real-time perception, and control within ROS frameworks.Main interests include probabilistic SLAM,policy optimization, and deep reinforcement learning for adaptive decision-making under uncertainty.Focused on designing algorithmic frameworks for resilient autonomy in GPS-denied and dynamically complex environments, emphasizing transferable policy learning, uncertainty-aware sensor fusion, and optimization-based motion planning for sim-to-real generalization.
+I build autonomous systems and take them from algorithm to flying, driving or wearable hardware. Most of my work sits in three areas: distributed control for aerial swarms, model-based and learned control for ground and aerial manipulators, and rehabilitation exoskeletons.
+
+The part I care about is the gap between a control law that converges on a plot and the same law on a real robot, where sensors are noisy, the loop runs late and the payload is not where the model thinks it is.
+
+Currently a Research Assistant at the Robotics Research Center, working on learning-based adaptive control for aerial manipulators.
 
 
 ##  GitHub Stats & Trophies
